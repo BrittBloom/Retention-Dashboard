@@ -1,0 +1,117 @@
+.retention-table-container {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.table-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e3a5f;
+  padding: 12px 16px;
+  margin: 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.retention-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.retention-table thead {
+  background: #1e3a5f;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.retention-table th {
+  color: white;
+  font-weight: 600;
+  padding: 8px 6px;
+  text-align: center;
+  white-space: nowrap;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.retention-table th.cohort-header {
+  text-align: left;
+  min-width: 70px;
+  padding-left: 12px;
+}
+
+.retention-table th.value-header {
+  text-align: right;
+  min-width: 60px;
+}
+
+.retention-table th.month-header {
+  min-width: 52px;
+}
+
+.retention-table tbody tr {
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.retention-table tbody tr:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
+
+.cohort-cell {
+  font-weight: 500;
+  color: #334155;
+  padding: 6px 12px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.value-cell {
+  font-weight: 500;
+  color: #64748b;
+  padding: 6px 8px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.percentage-cell {
+  padding: 6px 4px;
+  text-align: center;
+  font-weight: 500;
+  transition: background-color 0.2s;
+  min-width: 52px;
+}
+
+/* Summary rows */
+.summary-row {
+  border-top: 2px solid #e2e8f0;
+}
+
+.summary-row .summary-label {
+  font-weight: 700;
+  color: #1e3a5f;
+  font-size: 10px;
+}
+
+.average-row {
+  background-color: #f8fafc;
+}
+
+.weighted-row {
+  background-color: #f1f5f9;
+}
+
+.no-data {
+  padding: 24px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 12px;
+}
